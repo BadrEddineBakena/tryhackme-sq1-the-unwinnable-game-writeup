@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://badreddinebakena.github.io/tryhackme-sq1-the-unwinnable-game-writeup/sitemap.xml

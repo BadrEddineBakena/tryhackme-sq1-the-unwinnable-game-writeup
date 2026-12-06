@@ -1,0 +1,30 @@
+[project]
+site_name = "SQ1 — The Unwinnable Game"
+site_description = "TryHackMe Advent of Cyber 2026 Side Quest 1 (Cypher Creek) write-up: beating a client-side HMAC scoreboard, command injection, SSH key persistence, a deterministic password, and Linux privilege escalation to root."
+site_author = "Badr Eddine BAKENA"
+repo_url = "https://github.com/BadrEddineBakena/tryhackme-sq1-the-unwinnable-game-writeup"
+site_url = "https://badreddinebakena.github.io/tryhackme-sq1-the-unwinnable-game-writeup/"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["stylesheets/extra.css"]
+nav = [
+  { "Walkthrough" = "index.md" },
+  { "Answer key (spoilers)" = "answer-key.md" },
+]
+
+[project.theme]
+features = ["navigation.sections", "navigation.path", "search.highlight", "content.code.copy"]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "blue grey"
+accent = "teal"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "blue grey"
+accent = "teal"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"

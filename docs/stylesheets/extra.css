@@ -1,0 +1,68 @@
+/* SQ1 — The Unwinnable Game: Cypher Creek field notes */
+:root {
+  --md-text-font: "Inter", "Segoe UI", system-ui, sans-serif;
+  --md-code-font: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  --md-primary-fg-color: #263746;
+  --md-primary-fg-color--light: #3a5367;
+  --md-primary-fg-color--dark: #1a2935;
+  --md-accent-fg-color: #0d9488;
+}
+
+.md-typeset {
+  font-size: 0.86rem;
+  line-height: 1.72;
+}
+
+.md-typeset h1 {
+  font-weight: 760;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+}
+
+.md-typeset h2 {
+  margin-top: 2.4em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  letter-spacing: -0.02em;
+}
+
+.md-typeset h3 { letter-spacing: -0.01em; }
+
+.md-typeset img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.1rem auto 0.35rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.55rem;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+.md-typeset p > em:only-child {
+  display: block;
+  margin: 0.35rem 0 1.25rem;
+  color: var(--md-default-fg-color--light);
+  text-align: center;
+  font-size: 0.72rem;
+}
+
+.md-typeset pre > code {
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: 0.76rem;
+}
+
+.md-typeset .admonition,
+.md-typeset details { border-radius: 0.45rem; }
+
+.md-typeset blockquote { border-left-color: var(--md-accent-fg-color); }
+
+@media screen and (min-width: 76.25em) {
+  .md-content { max-width: 100%; }
+  .md-content__inner { max-width: 930px; margin-inline: auto; }
+}
